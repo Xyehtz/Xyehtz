@@ -2,6 +2,8 @@
 ---
 I'm Alejandro, here you can find some of the things I'm working on!
 
+***I've moved to a self hosted Git server, only mirrors of what I want to show will be here from now on (Dec 15, 2026)***
+
 ## Technologies
 
 [![Technologies](https://skillicons.dev/icons?i=cs,java,javascript,nodejs,go,rust&theme=dark)](https://skillicons.dev)
